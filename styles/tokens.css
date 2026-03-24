@@ -1,0 +1,79 @@
+/* Design tokens for Eren Psikoteknik
+ * Renk paleti, spacing, radius ve gölge değişkenleri
+ * Kaynak: psikoteknik-design-spec.md v1.0
+ */
+
+:root {
+  /* === PRIMARY — Kurumsal Lacivert === */
+  --color-primary-900: #0F2451;   /* Footer, dark backgrounds */
+  --color-primary-800: #1A3A72;   /* Ana marka rengi, navbar */
+  --color-primary-700: #1E4A8A;   /* Hover states */
+  --color-primary-600: #2563A8;   /* Aktif linkler, focus ring */
+  --color-primary-100: #DBEAFE;   /* Hafif tintli arka planlar */
+  --color-primary-50:  #EFF6FF;   /* Kart hover, section tint */
+
+  /* === SECONDARY — Teal/Klinik === */
+  --color-teal-800: #065F77;      /* İkincil başlıklar, accent ikonlar */
+  --color-teal-600: #0891B2;      /* Info banner, badge */
+  --color-teal-100: #CFFAFE;      /* Feature kart arka planı */
+  --color-teal-50:  #ECFEFF;      /* Dönüşümlü section tint */
+
+  /* === ACCENT — CTA Turuncu === */
+  --color-accent-700: #B84A0C;    /* Primary CTA hover */
+  --color-accent-600: #D4550C;    /* Primary CTA buton arka planı */
+  --color-accent-50:  #FFF7ED;    /* Uyarı arka planı */
+
+  /* === SEMANTİK === */
+  --color-success-700: #15803D;
+  --color-success-100: #DCFCE7;
+  --color-warning-700: #B45309;
+  --color-warning-100: #FEF3C7;
+  --color-error-700:   #B91C1C;
+  --color-error-100:   #FEE2E2;
+
+  /* === NEUTRAL === */
+  --color-neutral-900: #111827;   /* Ana gövde metni */
+  --color-neutral-700: #374151;   /* İkincil metin */
+  --color-neutral-500: #6B7280;   /* Caption, placeholder */
+  --color-neutral-400: #9CA3AF;   /* Disabled */
+  --color-neutral-300: #D1D5DB;   /* Divider, input border (default) */
+  --color-neutral-200: #E5E7EB;   /* Kart border, tablo çizgisi */
+  --color-neutral-100: #F3F4F6;   /* Dönüşümlü section bg */
+  --color-neutral-50:  #F9FAFB;   /* Sayfa arka planı */
+  --color-white:       #FFFFFF;   /* Kart yüzeyi, modal */
+
+  /* === SPACING — 8px grid === */
+  --space-1:  4px;    /* Mikro boşluk, ikon padding */
+  --space-2:  8px;    /* Satır içi eleman, sıkışık etiketler */
+  --space-3:  12px;   /* Kompakt padding, chip gap */
+  --space-4:  16px;   /* Varsayılan iç padding, liste öğe gap */
+  --space-5:  20px;   /* Input field padding, kart içi */
+  --space-6:  24px;   /* Standart bileşen gap */
+  --space-8:  32px;   /* Section iç padding, kart padding */
+  --space-10: 40px;   /* Orta bileşen arası gap */
+  --space-12: 48px;   /* Büyük boşluk, section arası (mobil) */
+  --space-16: 64px;   /* Section dikey padding (mobil) */
+  --space-20: 80px;   /* Section dikey padding (tablet) */
+  --space-24: 96px;   /* Section dikey padding (desktop) */
+  --space-32: 128px;  /* Hero dikey padding */
+
+  /* === BORDER RADIUS === */
+  --radius-none: 0px;
+  --radius-sm:   4px;     /* Badge, chip, küçük tag */
+  --radius-md:   8px;     /* Input, buton (varsayılan) */
+  --radius-lg:   12px;    /* Kart (varsayılan) */
+  --radius-xl:   16px;    /* Öne çıkan/vurgulu kartlar */
+  --radius-2xl:  24px;    /* Hero görsel, modal */
+  --radius-full: 9999px;  /* Pill, avatar, toggle */
+
+  /* === SHADOWS === */
+  --shadow-none: none;
+  --shadow-xs:   0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm:   0 1px 3px rgba(0,0,0,0.10), 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md:   0 4px 6px rgba(0,0,0,0.07),  0 2px 4px rgba(0,0,0,0.06);
+  --shadow-lg:   0 10px 15px rgba(0,0,0,0.10), 0 4px 6px rgba(0,0,0,0.05);
+  --shadow-xl:   0 20px 25px rgba(0,0,0,0.10), 0 8px 10px rgba(0,0,0,0.04);
+  --shadow-focus:       0 0 0 3px rgba(37,99,168,0.40);   /* Focus ring - mavi */
+  --shadow-focus-error: 0 0 0 3px rgba(185,28,28,0.35);  /* Focus ring - hata */
+}
+

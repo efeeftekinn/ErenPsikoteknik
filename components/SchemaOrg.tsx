@@ -19,8 +19,8 @@ export function SchemaOrg() {
     openingHours: ["Mo-Fr 08:00-18:00", "Sa 09:00-14:00"],
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 37.215,
-      longitude: 28.367,
+      latitude: 37.210172,
+      longitude: 28.356504,
     },
   };
 

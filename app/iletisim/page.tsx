@@ -34,7 +34,7 @@ export default function IletisimPage() {
                 title="Eren Psikoteknik Konumu - Muğla"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3189.038816963971!2d28.367!3d37.215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zTcO8xZ9sYQ!5e0!3m2!1str!2str!4v1700000000000"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=28.3265%2C37.1802%2C28.3865%2C37.2402&layer=mapnik&marker=37.210172%2C28.356504"
               />
             </div>
 

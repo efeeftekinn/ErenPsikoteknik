@@ -46,12 +46,12 @@ export default function IletisimPage() {
                   WhatsApp üzerinden de yazabilirsiniz.
                 </p>
                 <div className="contact-main__primary-actions">
-                  <a href="tel:+905551112233" className="btn btn-primary btn-lg">
+                  <a href="tel:+905061066311" className="btn btn-primary btn-lg">
                     Hemen Ara
                     <Phone size={18} aria-hidden="true" />
                   </a>
                   <a
-                    href="https://wa.me/905551112233"
+                    href="https://wa.me/905061066311"
                     className="btn btn-secondary btn-lg"
                   >
                     WhatsApp
@@ -67,9 +67,9 @@ export default function IletisimPage() {
                 <div>
                   <p className="text-caption">Adres</p>
                   <p className="text-body">
-                    Muğla Merkez, Örnek Cad. No: 1
+                    Muslihittin Mahalesi Mehmet Zekai Özbek sk. No 37/4
+                    Menteşe Muğla
                     <br />
-                    Muğla
                   </p>
                 </div>
               </div>
@@ -81,7 +81,7 @@ export default function IletisimPage() {
                 <div>
                   <p className="text-caption">Telefon</p>
                   <p className="text-body">
-                    <a href="tel:+905551112233">+90 (555) 111 22 33</a>
+                    <a href="tel:+905061066311">0 (506) 106 63 11</a>
                   </p>
                 </div>
               </div>
@@ -93,7 +93,7 @@ export default function IletisimPage() {
                 <div>
                   <p className="text-caption">WhatsApp</p>
                   <p className="text-body">
-                    <a href="https://wa.me/905551112233">
+                    <a href="https://wa.me/905061066311">
                       WhatsApp üzerinden yazın
                     </a>
                   </p>
@@ -107,8 +107,8 @@ export default function IletisimPage() {
                 <div>
                   <p className="text-caption">E-posta</p>
                   <p className="text-body">
-                    <a href="mailto:info@erenpsikoteknik.net">
-                      info@erenpsikoteknik.net
+                    <a href="mailto:psikotek.eren@gmail.com">
+                      psikotek.eren@gmail.com
                     </a>
                   </p>
                 </div>
@@ -142,10 +142,10 @@ export default function IletisimPage() {
               Acil randevu için hemen arayın:
             </span>
             <span className="contact-emergency__phone">
-              +90 (555) 111 22 33
+              0 (506) 106 63 11
             </span>
           </div>
-          <a href="tel:+905551112233" className="btn btn-outlined-white">
+          <a href="tel:+905061066311" className="btn btn-outlined-white">
             Şimdi Ara
           </a>
         </div>

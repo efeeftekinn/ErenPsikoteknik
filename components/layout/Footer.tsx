@@ -79,25 +79,26 @@ export function Footer() {
                 <li>
                   <span className="site-footer__contact-label">Adres</span>
                   <span className="site-footer__contact-value">
-                    Muğla Merkez, Örnek Cad. No: 1
+                    Muslihittin Mahalesi Mehmet Zekai Özbek sk. No 37/4 Menteşe
+                    Muğla
                   </span>
                 </li>
                 <li>
                   <span className="site-footer__contact-label">Telefon</span>
                   <a
-                    href="tel:+905551112233"
+                    href="tel:+905061066311"
                     className="site-footer__contact-value"
                   >
-                    +90 (555) 111 22 33
+                    0 (506) 106 63 11
                   </a>
                 </li>
                 <li>
                   <span className="site-footer__contact-label">E-posta</span>
                   <a
-                    href="mailto:info@erenpsikoteknik.net"
+                    href="mailto:psikotek.eren@gmail.com"
                     className="site-footer__contact-value"
                   >
-                    info@erenpsikoteknik.net
+                    psikotek.eren@gmail.com
                   </a>
                 </li>
                 <li>

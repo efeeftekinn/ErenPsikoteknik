@@ -18,11 +18,11 @@ export function HomeCtaBanner() {
             Online Randevu
           </Link>
           <a
-            href="tel:+905551112233"
+            href="tel:+905061066311"
             className="btn btn-outlined-white btn-lg home-cta__phone-btn"
           >
             <PhoneCall size={18} aria-hidden="true" />
-            <span>0 (555) 111 22 33</span>
+            <span>0 (506) 106 63 11</span>
           </a>
         </div>
       </div>

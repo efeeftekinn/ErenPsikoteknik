@@ -38,8 +38,8 @@ export function Navbar() {
             <span className="navbar__phone-label text-caption">
               Randevu Hattı
             </span>
-            <a href="tel:+905551112233" className="navbar__phone-number">
-              +90 (555) 111 22 33
+            <a href="tel:+905061066311" className="navbar__phone-number">
+              0 (506) 106 63 11
             </a>
           </div>
           <Link href="/iletisim" className="btn btn-primary btn-lg">

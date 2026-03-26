@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
+import Script from "next/script";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -25,6 +26,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 const siteUrl = getSiteUrl();
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const heroImagePath = `${basePath}/images/ChatGPT%20Image%20Mar%2018%2C%202026%2C%2003_55_45%20PM.png`;
+const googleAdsId = "AW-18043240950";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -68,6 +70,18 @@ export default function RootLayout({
           } as CSSProperties
         }
       >
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${googleAdsId}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-ads-gtag" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${googleAdsId}');
+          `}
+        </Script>
         <SchemaOrg />
         <a href="#main-content" className="skip-link">
           İçeriğe geç

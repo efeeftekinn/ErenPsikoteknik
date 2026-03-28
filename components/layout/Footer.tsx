@@ -57,19 +57,19 @@ export function Footer() {
                 <li>
                   <Link href="/iletisim">İletişim</Link>
                 </li>
-                <li>
-                  <Link href="/iletisim">Randevu Al</Link>
-                </li>
               </ul>
             </div>
 
             <div className="site-footer__col">
               <h6>Hizmetlerimiz</h6>
               <ul className="site-footer__link-list">
-                <li>Sürücü Belgesi Psikoteknik</li>
-                <li>İş Yeri Uygunluk Değerlendirme</li>
+                <li>Psikoteknik Değerlendirme</li>
                 <li>Simülatör Testi</li>
-                <li>Sık Sorulan Sorular</li>
+                <li>
+                  <Link href="/psikoteknik-nedir#sik-sorulan-sorular">
+                    Sık Sorulan Sorular
+                  </Link>
+                </li>
               </ul>
             </div>
 
@@ -79,7 +79,7 @@ export function Footer() {
                 <li>
                   <span className="site-footer__contact-label">Adres</span>
                   <span className="site-footer__contact-value">
-                    Muslihittin Mahalesi Mehmet Zekai Özbek sk. No 37/4 Menteşe
+                    Muslihittin mah. Mehmet Zekai Özbek sk. No 37/4 Menteşe
                     Muğla
                   </span>
                 </li>
@@ -106,7 +106,7 @@ export function Footer() {
                     Çalışma Saatleri
                   </span>
                   <span className="site-footer__contact-value">
-                    Pzt–Cum: 08.00–18.00 · Cmt: 09.00–14.00
+                    Pzt–Cum: 09.00–18.00 · Cmt: 09.00–18.00
                   </span>
                 </li>
               </ul>

@@ -171,10 +171,14 @@ export default function PsikoteknikNedirPage() {
         </div>
       </section>
 
-      <section className="faq-section">
+      <section
+        id="sik-sorulan-sorular"
+        className="faq-section"
+        aria-labelledby="sik-sorulan-sorular-baslik"
+      >
         <div className="container faq-section__inner">
           <div className="home-section-heading home-section-heading--center">
-            <h2>Sık Sorulan Sorular</h2>
+            <h2 id="sik-sorulan-sorular-baslik">Sık Sorulan Sorular</h2>
             <p className="text-body home-section-heading__lead">
               Psikoteknik değerlendirme süreci hakkında en sık merak edilen soruların
               cevaplarını burada bulabilirsiniz.

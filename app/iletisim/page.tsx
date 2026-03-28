@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function IletisimPage() {
   return (
-    <>
+    <div className="iletisim-page">
       <InnerPageHero
         breadcrumb="Anasayfa / İletişim"
         title="İletişim ve Randevu"
@@ -67,7 +67,7 @@ export default function IletisimPage() {
                 <div>
                   <p className="text-caption">Adres</p>
                   <p className="text-body">
-                    Muslihittin Mahalesi Mehmet Zekai Özbek sk. No 37/4
+                    Muslihittin mah. Mehmet Zekai Özbek sk. No 37/4
                     Menteşe Muğla
                     <br />
                   </p>
@@ -121,9 +121,9 @@ export default function IletisimPage() {
                 <div>
                   <p className="text-caption">Çalışma Saatleri</p>
                   <p className="text-body">
-                    Pzt–Cum: 08.00–18.00
+                    Pzt–Cum: 09.00–18.00
                     <br />
-                    Cmt: 09.00–14.00 · Paz: Kapalı
+                    Cmt: 09.00–18.00 · Paz: Kapalı
                   </p>
                 </div>
               </div>
@@ -150,7 +150,7 @@ export default function IletisimPage() {
           </a>
         </div>
       </div>
-    </>
+    </div>
   );
 }
 

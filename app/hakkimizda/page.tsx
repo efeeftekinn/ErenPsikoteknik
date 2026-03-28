@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { InnerPageHero } from "@/components/sections/InnerPageHero";
 import { ShieldCheck, Zap, GraduationCap } from "lucide-react";
 
@@ -22,9 +23,17 @@ export default function HakkimizdaPage() {
 
       <section className="about-story">
         <div className="container about-story__grid">
-          <div className="about-story__image" aria-hidden="true">
+          <div className="about-story__image">
             <div className="about-story__image-placeholder">
-              <span className="text-caption">
+              <Image
+                src="/images/fotoLast.webp"
+                alt="Muğla Eren Psikoteknik değerlendirme ortamı"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="about-story__image-photo"
+                priority={false}
+              />
+              <span className="text-caption about-story__image-caption">
                 Muğla Eren Psikoteknik Değerlendirme Odası
               </span>
             </div>
@@ -48,7 +57,7 @@ export default function HakkimizdaPage() {
 
             <div className="about-story__stats">
               <div>
-                <p className="about-story__stat-value">15.000+</p>
+                <p className="about-story__stat-value">2000+</p>
                 <p className="text-caption about-story__stat-label">
                   Tamamlanan Değerlendirme
                 </p>

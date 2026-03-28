@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import type { CSSProperties } from "react";
 import Script from "next/script";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
@@ -28,6 +28,11 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const heroImagePath = `${basePath}/images/ChatGPT%20Image%20Mar%2018%2C%202026%2C%2003_55_45%20PM.png`;
 const googleAdsId = "AW-18043240950";
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
@@ -36,7 +41,7 @@ export const metadata: Metadata = {
     template: "%s | Eren Psikoteknik",
   },
   description:
-    "Eren Psikoteknik, Muğla'da T.C. Sağlık Bakanlığı onaylı psikoteknik değerlendirme merkezi. Sürücü belgesi ve iş yeri uygunluk değerlendirmelerinde aynı gün sonuç.",
+    "Eren Psikoteknik, Muğla'da T.C. Sağlık Bakanlığı onaylı psikoteknik değerlendirme merkezi. Sürücü belgesi aynı gün sonuç.",
   openGraph: {
     type: "website",
     locale: "tr_TR",

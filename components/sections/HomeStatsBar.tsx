@@ -1,8 +1,8 @@
 export function HomeStatsBar() {
   const stats = [
-    { value: "15.000+", label: "Değerlendirilen Birey" },
-    { value: "8", label: "Yıllık Deneyim" },
-    { value: "12", label: "Uzman Personel" },
+    { value: "2000+", label: "Değerlendirilen Birey" },
+    { value: "5", label: "Yıllık Deneyim" },
+    { value: "3", label: "Uzman Personel" },
     { value: "100%", label: "Sağlık Bakanlığı Uyumluluğu" },
   ];
 

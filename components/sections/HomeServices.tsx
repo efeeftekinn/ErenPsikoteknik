@@ -5,16 +5,9 @@ export function HomeServices() {
   const services = [
     {
       icon: <Car size={40} aria-hidden="true" />,
-      title: "Sürücü Belgesi Psikoteknik Değerlendirmesi",
+      title: "Psikoteknik Değerlendirmesi",
       description:
         "C, D, E sınıfı ehliyet almak veya yenilemek için gerekli psikoteknik değerlendirmeleri, mevzuata uygun şekilde gerçekleştiriyoruz.",
-      href: "/psikoteknik-nedir",
-    },
-    {
-      icon: <BriefcaseBusiness size={40} aria-hidden="true" />,
-      title: "İş Yeri Uygunluk Değerlendirmesi",
-      description:
-        "Belirli meslek gruplarında çalışanların dikkat, reaksiyon ve psikolojik yeterliliklerini objektif testlerle ölçüyoruz.",
       href: "/psikoteknik-nedir",
     },
     {

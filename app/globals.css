@@ -41,7 +41,7 @@ body::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background-image: var(--hero-image-url, url("/images/ChatGPT%20Image%20Mar%2018%2C%202026%2C%2003_55_45%20PM.png"));
+  background-image: var(--hero-image-url, url("/images/ChatGPT.webp"));
   background-size: cover;
   background-position: center;
   filter: blur(28px);
@@ -1036,7 +1036,7 @@ h6 {
       rgba(15, 36, 81, 0.75) 60%,
       rgba(15, 36, 81, 0.5) 100%
     ),
-    var(--hero-image-url, url("/images/ChatGPT%20Image%20Mar%2018%2C%202026%2C%2003_55_45%20PM.png"));
+    var(--hero-image-url, url("/images/ChatGPT.webp"));
   background-size: cover;
   background-position: center right;
   color: var(--color-white);
@@ -1435,7 +1435,7 @@ h6 {
       rgba(26, 58, 114, 0.80) 60%,
       rgba(26, 58, 114, 0.55) 100%
     ),
-    var(--hero-image-url, url("/images/ChatGPT%20Image%20Mar%2018%2C%202026%2C%2003_55_45%20PM.png"));
+    var(--hero-image-url, url("/images/ChatGPT.webp"));
   background-size: cover;
   background-position: center;
   color: var(--color-white);

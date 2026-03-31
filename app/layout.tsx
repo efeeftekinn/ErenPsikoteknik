@@ -25,7 +25,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 const siteUrl = getSiteUrl();
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-const heroImagePath = `${basePath}/images/ChatGPT%20Image%20Mar%2018%2C%202026%2C%2003_55_45%20PM.png`;
+const heroImagePath = `${basePath}/images/ChatGPT.webp`;
 const googleAdsId = "AW-18043240950";
 
 export const viewport: Viewport = {
